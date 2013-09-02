@@ -1,0 +1,15 @@
+##
+	GCD algorithm
+##
+
+gcd := 
+uln {a,b}
+ah # ah uaaah is a compound statement, inside which can reside more statements 
+	kn'a b == 0
+		lw'nafh a
+	li'hee
+		lw'nafh gcd{b,a%b}	
+uaaah
+
+goka gcd{180,48}
+goka "\n"

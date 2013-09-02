@@ -1,0 +1,13 @@
+##
+	Hello World program
+##
+
+goka "Hello, World!\n"
+
+
+# function definition via lamda expression fncname := uln {paramlist} statement
+printline := uln {line} goka line+"\n"
+
+printline{"Hello again, World!"}
+
+

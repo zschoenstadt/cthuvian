@@ -1,0 +1,78 @@
+##
+	Example of using radix notation for integers
+##
+
+println := uln {x} ah goka x goka "\n" uaaah
+
+base2	:=	2r10 #Binary
+base3	:=	3r12
+base4	:=	4r123
+base5	:=	5r1234
+base6	:=	6r12345
+base7	:=	7r123456 
+base8	:=	8r1234567 #Octal
+base9	:=	9r12345678
+base10	:=	10r123456789 # syntactically, 10r is redundant to just writing out the number 123456789, but when doing alot of work in other bases, its nice to distinguish it by writing it in radix notation
+base11	:=	11r123456789A
+base12	:=	12r123456789AB #The best base
+base13	:=	13r123456789ABC
+base14	:=	14r123456789ABCD
+base15	:=	15r123456789ABCDE
+base16	:=	16r123456789ABCDEF #Hex
+base17	:=	17r123456789ABCDEFG
+base18	:=	18r123456789ABCDEFGH
+base19	:=	19r123456789ABCDEFGHI
+base20	:=	20r123456789ABCDEFGHIJ
+base21	:=	21r123456789ABCDEFGHIJK
+base22	:=	22r123456789ABCDEFGHIJKL
+base23	:=	23r123456789ABCDEFGHIJKLM
+base24	:=	24r123456789ABCDEFGHIJKLMN
+base25	:=	25r123456789ABCDEFGHIJKLMNO
+base26	:=	26r123456789ABCDEFGHIJKLMNOP
+base27	:=	27r123456789ABCDEFGHIJKLMNOPQ
+base28	:=	28r123456789ABCDEFGHIJKLMNOPQR
+base29	:=	29r123456789ABCDEFGHIJKLMNOPQRS
+base30	:=	30r123456789ABCDEFGHIJKLMNOPQRST
+base31	:=	31r123456789ABCDEFGHIJKLMNOPQRSTU
+base32	:=	32r123456789ABCDEFGHIJKLMNOPQRSTUV
+base33	:=	33r123456789ABCDEFGHIJKLMNOPQRSTUVW
+base34	:=	34r123456789ABCDEFGHIJKLMNOPQRSTUVWX
+base35	:=	35r123456789ABCDEFGHIJKLMNOPQRSTUVWXY
+base36	:=	36r123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ
+
+println{base2}
+println{base3}
+println{base4}
+println{base5}
+println{base6}
+println{base7}
+println{base8}
+println{base9}
+println{base10}
+println{base11}
+println{base12}
+println{base13}
+println{base14}
+println{base15}
+println{base16}
+println{base17}
+println{base18}
+println{base19}
+println{base20}
+println{base21}
+println{base22}
+println{base23}
+println{base24}
+println{base25}
+println{base26}
+println{base27}
+println{base28}
+println{base29}
+println{base30}
+println{base31}
+println{base32}
+println{base33}
+println{base34}
+println{base35}
+println{base36}
+println{"over kill"}

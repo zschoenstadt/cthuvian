@@ -1,0 +1,31 @@
+##
+	Written in Cthuvian 0.1.1
+	Examples of various possiblities for iteration
+##
+
+#
+# Simple While loop
+#
+x := 0
+nnnkn'a x < 10 ah
+	goka "Help! I am stuck in a loop! " goka x goka "\n"
+	x := x + 1
+uaaah
+
+goka "\n" # For to make output pretty
+
+#
+# Iterating Function
+#
+counter := uln {} ah
+	c := -1
+	c := c + 1
+	lw'nafh c
+uaaah
+
+nnnkn'a ( x := counter{} ) < 10 ah
+	goka x goka "\n"
+uaaah
+
+goka "\n" # For to make output pretty
+

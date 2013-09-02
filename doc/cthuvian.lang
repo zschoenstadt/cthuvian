@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<language id="cthuvian" _name="Cthuvian" version="2.0" _section="Scripts">
+	<metadata>
+		<property name="mimetypes">text/plain</property>
+		<property name="globs">*.uln</property>
+	</metadata>
+	<styles>		
+		<style id="comment" _name="Comment0" map-to="def:comment"/>
+		<style id="yellow0" _name="Yellow0" map-to="def:type"/>		
+		<style id="orange0" _name="Orange0" map-to="def:preprocessor"/>
+		<style id="red0" _name="Red0"	map-to="def:special-char"/>
+		<style id="magenta0" _name="Magenta0" map-to="def:note"/>
+		<style id="violet0" _name="Violet0" map-to="def:underlined"/>
+		<style id="blue0" _name="Blue0" map-to="def:identifier"/>
+		<style id="cyan0" _name="Cyan0" map-to="def:string"/>
+		<style id="green0" _name="Green0" map-to="def:statement"/>		
+	</styles>
+	<definitions>
+		<context id="cthuvian">
+			<include>
+
+				<context id="block-comment" style-ref="comment">
+    				<start>##</start>
+    				<end>##</end>
+				</context>
+
+				<context id="comment" style-ref="comment">
+    				<start>#</start>
+    				<end>$</end>
+				</context>
+
+				<context id="string" end-at-line-end="true" style-ref="cyan0">
+					<start>"</start>
+					<end>"</end>
+					<include>
+						 <context id="escape" style-ref="red0">
+					        <match>\\.</match>
+    					</context>
+					</include>
+				</context>
+				
+				<context id="radix" style-ref="cyan0">
+					<match>\d\d?([rR]\w+)</match>
+				</context>
+
+				<context id="float" style-ref="cyan0">
+					<match>(\d+([Ee][+-]?\d+))|(\d*\.\d+([Ee][+-]?\d+)?)|(\d+\.\d*([Ee][+-]?\d+)?)</match>
+				</context>								
+
+				<context id="deci" style-ref="cyan0">
+					<match extended="true">(?&lt;![\w\.])[0-9]+(?![\w\.])</match>
+				</context>
+				
+				<context id="ops" style-ref="yellow0">
+					<match>:=|\+|-|\*|\/|%|&lt;=|&gt;=|==|~=|\$?(\||&amp;|~|\^|&lt;|&gt;|)</match>
+				</context>
+				
+				<context id="functors" style-ref="green0">
+					<keyword>h'geb</keyword>
+					<keyword>h'nageb</keyword>
+				</context>
+			
+				<context id="keywords" style-ref="violet0">
+					<keyword>ah</keyword>
+					<keyword>uaaah</keyword>
+					<keyword>kn\'a</keyword>
+					<keyword>li\'hee</keyword>
+					<keyword>nnnkn\'a</keyword>
+					<keyword>goka</keyword>
+					<keyword>gotha</keyword>
+					<keyword>lw\'nafh</keyword>
+					<keyword>uln</keyword>
+				</context>
+			</include>
+		</context>
+	</definitions>
+</language>
